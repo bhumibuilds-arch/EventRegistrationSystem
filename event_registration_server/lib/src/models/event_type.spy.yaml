@@ -1,0 +1,5 @@
+enum: EventType
+serialized: byName
+values:
+  - online
+  - offline

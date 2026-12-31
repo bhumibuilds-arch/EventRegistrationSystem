@@ -1,0 +1,9 @@
+class: ParticipantRecord
+fields:
+  registration: EventRegistration
+  participantName: String
+  participantEmail: String
+  participantPhone: String?
+  ticketCode: String?
+  ticketStatus: TicketStatus?
+  checkedInAt: DateTime?

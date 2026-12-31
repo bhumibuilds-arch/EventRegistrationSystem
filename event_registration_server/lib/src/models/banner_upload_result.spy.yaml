@@ -1,0 +1,4 @@
+class: BannerUploadResult
+fields:
+  url: String
+  storagePath: String

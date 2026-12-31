@@ -1,0 +1,6 @@
+enum: TicketStatus
+serialized: byName
+values:
+  - valid
+  - used
+  - cancelled

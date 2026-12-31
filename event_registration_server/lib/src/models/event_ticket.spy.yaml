@@ -1,0 +1,21 @@
+class: EventTicket
+table: event_ticket
+fields:
+  registration: EventRegistration?, relation(onDelete=Cascade)
+  event: Event?, relation(onDelete=Cascade)
+  participant: UserProfile?, relation(onDelete=Cascade)
+  ticketCode: String
+  qrPayload: String
+  status: TicketStatus
+  issuedAt: DateTime, default=now
+  usedAt: DateTime?
+indexes:
+  event_ticket_code_idx:
+    fields: ticketCode
+    unique: true
+  event_ticket_reg_idx:
+    fields: registrationId
+  event_ticket_event_idx:
+    fields: eventId
+  event_ticket_participant_idx:
+    fields: participantId

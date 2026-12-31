@@ -1,0 +1,11 @@
+class: TicketVerificationResult
+fields:
+  valid: bool
+  alreadyCheckedIn: bool
+  message: String
+  ticket: EventTicket?
+  event: Event?
+  registration: EventRegistration?
+  participantName: String?
+  participantEmail: String?
+  checkIn: TicketCheckIn?

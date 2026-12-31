@@ -1,0 +1,28 @@
+class: Event
+table: event
+fields:
+  organizer: UserProfile?, relation(onDelete=Cascade)
+  title: String
+  description: String
+  category: String
+  bannerUrl: String?
+  bannerStoragePath: String?
+  venue: String
+  location: String
+  meetingUrl: String?
+  eventType: EventType
+  startTime: DateTime
+  endTime: DateTime
+  registrationDeadline: DateTime
+  capacity: int
+  registeredCount: int, default=0
+  status: EventStatus, default=draft
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  event_organizer_idx:
+    fields: organizerId
+  event_status_start_idx:
+    fields: status, startTime
+  event_category_idx:
+    fields: category

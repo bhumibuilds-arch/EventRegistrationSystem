@@ -1,0 +1,8 @@
+class: RegistrationWithTicket
+fields:
+  registration: EventRegistration
+  event: Event
+  ticket: EventTicket?
+  organizerName: String
+  participantName: String
+  checkIn: TicketCheckIn?

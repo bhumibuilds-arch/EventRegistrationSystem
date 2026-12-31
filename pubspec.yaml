@@ -1,0 +1,15 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.12.2'
+
+workspace:
+  - event_registration_client
+  - event_registration_server
+  - event_registration_flutter
+
+dependency_overrides:
+  postgres: '>=3.5.16 <3.9.0'
+  flutter_secure_storage: ^10.0.0
+

@@ -1,0 +1,22 @@
+class: EventRegistration
+table: event_registration
+fields:
+  event: Event?, relation(onDelete=Cascade)
+  participant: UserProfile?, relation(onDelete=Cascade)
+  registrationCode: String
+  status: RegistrationStatus
+  notes: String?
+  registeredAt: DateTime, default=now
+  cancelledAt: DateTime?
+  updatedAt: DateTime, default=now
+indexes:
+  event_reg_code_idx:
+    fields: registrationCode
+    unique: true
+  event_reg_event_participant_idx:
+    fields: eventId, participantId
+    unique: true
+  event_reg_participant_idx:
+    fields: participantId
+  event_reg_event_status_idx:
+    fields: eventId, status

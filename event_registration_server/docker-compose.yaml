@@ -1,0 +1,44 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8095:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: event_registration
+      POSTGRES_PASSWORD: "eIx2_bNvhC3R_OvHQHNify_-LNbcjC2J"
+    volumes:
+      - event_registration_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:6.2.6
+    ports:
+      - "8096:6379"
+    command: redis-server --requirepass "BDPhZlC4mY1vIt2kWRtLHgQ-jY0bg6mS"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9095:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: event_registration_test
+      POSTGRES_PASSWORD: "nzACJpu-DfXT3Ry4FDKgM7BKoQtp3fwA"
+    volumes:
+      - event_registration_test_data:/var/lib/postgresql/data
+
+  redis_test:
+    image: redis:6.2.6
+    ports:
+      - "9096:6379"
+    command: redis-server --requirepass "0NfGozxfr6bm-zxvMCj1Oiqyajx8Wh-X"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+volumes:
+  event_registration_data:
+  event_registration_test_data:

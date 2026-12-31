@@ -1,0 +1,22 @@
+class: UserProfile
+table: app_user_profile
+fields:
+  authUserId: UuidValue
+  fullName: String
+  email: String
+  role: UserRole
+  phone: String?
+  organization: String?
+  bio: String?
+  avatarUrl: String?
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  app_user_profile_auth_user_idx:
+    fields: authUserId
+    unique: true
+  app_user_profile_email_idx:
+    fields: email
+    unique: true
+  app_user_profile_role_idx:
+    fields: role

@@ -1,0 +1,15 @@
+class: TicketCheckIn
+table: ticket_check_in
+fields:
+  ticket: EventTicket?, relation(onDelete=Cascade)
+  event: Event?, relation(onDelete=Cascade)
+  checkedInBy: UserProfile?, relation(onDelete=Cascade)
+  checkedInAt: DateTime, default=now
+  method: String
+  notes: String?
+indexes:
+  ticket_checkin_ticket_idx:
+    fields: ticketId
+    unique: true
+  ticket_checkin_event_idx:
+    fields: eventId

@@ -1,0 +1,15 @@
+class: OrganizerDashboardStats
+fields:
+  totalEvents: int
+  publishedEvents: int
+  draftEvents: int
+  cancelledEvents: int
+  upcomingEvents: int
+  totalRegistrations: int
+  confirmedRegistrations: int
+  cancelledRegistrations: int
+  totalCapacity: int
+  availableSeats: int
+  checkedInCount: int
+  events: List<Event>
+  recentRegistrations: List<ParticipantRecord>

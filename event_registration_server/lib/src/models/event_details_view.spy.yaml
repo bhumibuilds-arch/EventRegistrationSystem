@@ -1,0 +1,10 @@
+class: EventDetailsView
+fields:
+  event: Event
+  organizerName: String
+  organizerOrganization: String?
+  organizerBio: String?
+  availableSeats: int
+  isRegistered: bool
+  myRegistration: EventRegistration?
+  myTicket: EventTicket?

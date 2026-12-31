@@ -1,0 +1,44 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+authApp:
+  - register:
+  - login:
+  - getMyProfile:
+  - updateMyProfile:
+  - signOutAllSessions:
+event:
+  - getCategories:
+  - listEvents:
+  - getEventDetails:
+  - uploadBanner:
+  - createEvent:
+  - updateEvent:
+  - updateEventStatus:
+  - deleteEvent:
+  - getMyOrganizedEvents:
+organizer:
+  - getDashboardStats:
+  - getEventParticipants:
+  - cancelParticipantRegistration:
+  - lookupTicket:
+  - checkInTicket:
+registration:
+  - registerForEvent:
+  - cancelRegistration:
+  - getMyRegistrations:
+  - getMyTickets:
+greeting:
+  - hello:
